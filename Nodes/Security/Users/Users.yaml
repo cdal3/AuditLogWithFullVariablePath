@@ -1,0 +1,10 @@
+Name: Users
+Id: g=8cdfe95c558e909385d4fe7ddc9a2655
+Type: UsersCategoryFolder
+Children:
+- Name: User1
+  Id: g=b2eaa471ebcda0b5018fff9ae3686c5b
+  Type: UserType
+- Name: User2
+  Id: g=a85c0673170a7f90ad01201c4a99c40f
+  Type: UserType
